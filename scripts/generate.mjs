@@ -21,9 +21,11 @@ function formatPullRequest(item) {
 
   // Inside the link, URLs and @mentions in the title cannot become extra links.
   const title = item.title.trim().replace(/\s+/g, ' ')
+    .replace(/^(?:fix|feat|docs|test|refactor|chore)(?:\([^)]+\))?!?: (?=\S)/, '')
+    .replace(/^[a-z]/, letter => letter.toUpperCase())
     .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
     .replace(/[\\`*_\[\]~|!$]/g, '\\$&');
-  return `- ${project} · [#${item.number} ${title}](${url})`;
+  return `- ${project} · [${title} (#${item.number})](${url})`;
 }
 
 async function recentPullRequests() {
