@@ -1,4 +1,4 @@
-name: Update Profile Telemetry & SVGs
+name: Refresh recent pull requests
 
 on:
   schedule:
@@ -8,32 +8,27 @@ on:
 permissions:
   contents: write
 
+concurrency: profile-${{ github.ref }}
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Checkout profile repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '24'
 
-      - name: Regenerate live telemetry SVGs and README
+      - name: Refresh the README list
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: brightner
         run: node scripts/generate.mjs
 
-      - name: Commit updated profile if changed
+      - name: Commit only a changed README
         run: |
+          git diff --quiet -- README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/ README.md
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
-            exit 0
-          fi
-          git commit -m "chore(profile): refresh live OSS telemetry"
+          git commit -m "chore(profile): refresh recent pull requests" -- README.md
           git push
