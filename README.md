@@ -19,15 +19,7 @@ Most software breaks in the last 5%, where edge cases, keyboard flows, state bug
 - **[Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner)** · Product & UX reliability across Supabase Studio's dashboard, SQL workflows, and data tooling.
 - **[Langfuse](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner)** · Interaction craft, observability ergonomics, and interface polish across the open-source LLM engineering platform.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-2563A6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-08748C?style=flat&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-30343B?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-30753C?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-366991?style=flat&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-115C81?style=flat&logo=sqlite&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-287048?style=flat)
-![WebGL](https://img.shields.io/badge/WebGL-971F30?style=flat&logo=webgl&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-187441?style=flat&logo=ffmpeg&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2563A6?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-08748C?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-30343B?style=flat&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-30753C?style=flat&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-366991?style=flat&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-115C81?style=flat&logo=sqlite&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-287048?style=flat) ![WebGL](https://img.shields.io/badge/WebGL-971F30?style=flat&logo=webgl&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-187441?style=flat&logo=ffmpeg&logoColor=white)
 
 ### Recent Pull Requests
 
