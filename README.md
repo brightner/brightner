@@ -1,48 +1,26 @@
-### Hi, I'm Brightner Ferreira
+### Hi, I'm Brightner *(a.k.a. Kommander)*
 
-**Builder, Systems Thinker & AI-Native Product Engineer.**
-
-I don't stay inside one box — I obsess over turning messy, slow workflows into fast, sharp products. I love jumping from low-level rendering engines and multi-agent orchestration pipelines straight to pixel-level UI craft, keyboard shortcuts, and developer experience.
-
-If something feels sluggish, clunky, or broken, I pull it apart and ship a better version.
+Builder & engineer obsessed with turning slow, brittle workflows into fast, sharp software — from custom rendering engines and multi-agent systems to the small UI details people feel every day.
 
 ---
 
-#### What I'm Building
+#### Building
 
-##### **Cutbeacon** · *Founder · Private Production Platform*
-An agent-native video studio and deterministic rendering engine built from scratch — *"describe the style, ship the finished film."*
-
-- **Custom Deterministic Render Engine** — Headless Chromium/WebGL + hardware-accelerated HEVC/FFmpeg pipeline built for frame-accurate motion design and high-throughput rendering, rivaling and beating reference HTML-to-video workflows.
-- **Multi-Agent 10-Stage Production DAG** — Checkpointable orchestration (`script → factual check → scene plan → FTS5 media retrieval → assembly → QA gates → GPU render → delivery`) powered by SQLite FTS5 indexing across thousands of clips and scenes.
-- **Studio Cockpit & Analytics** — Real-time Next.js + TypeScript + `shadcn/ui` workspace combining outlier intelligence, pipeline telemetry, and automated YouTube performance analytics.
-- **AI-First Engineering** — Daily heavy user and orchestrator of autonomous coding agents, custom MCP tools, and headless verification loops to ship at startup speed without cutting engineering rigor.
+**Cutbeacon** *(Founder · Private)* — An agent-native video studio built around a custom deterministic Chromium/WebGL + FFmpeg render engine, fault-tolerant pipeline orchestration, local-first media indexing, and live YouTube performance analytics.
 
 ---
 
-#### Open-Source Contributions
+#### Open Source
 
-I contribute surgical, test-backed fixes to tools I genuinely admire — focused on real user friction, edge cases, interaction craft, and accessibility:
+Surgical, test-backed fixes for real user friction, edge cases, and interaction ergonomics:
 
-| Project | Focus Areas | Live PRs |
-| :--- | :--- | :--- |
-| **[supabase/supabase](https://github.com/supabase/supabase)** | Studio UX, query/chart precision, JSON & SQL workflows, mobile & keyboard navigation | [View PRs →](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner) |
-| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | Web UI, data tables, trace & prompt ergonomics, IME/keyboard handling, accessibility | [View PRs →](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner) |
+- **[supabase/supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner)** — Studio UX, query & chart accuracy, navigation, mobile and keyboard interactions.
+- **[langfuse/langfuse](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner)** — Web UI, tables, trace & prompt ergonomics, IME handling, and accessibility.
 
 ---
 
-#### How I Think & Build
+#### Stack
 
-- **End-to-End Ownership** — Comfortable moving from architecture, Python/Node tooling, and performance profiling to design systems and interaction polish.
-- **Speed With Proof** — Ship fast, keep diffs tight, write regression tests that fail first, and verify in real headless browsers.
-- **Relentless Curiosity** — Always experimenting with AI agents, creative pipelines, browser automation, and developer tools to unlock unfair leverage.
+`TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `SQLite` · `Playwright` · `FFmpeg` · `AI Agents & MCP`
 
----
-
-#### Core Stack
-
-`TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Radix UI` · `shadcn/ui` · `Node.js` · `Python` · `Playwright` · `Vitest` · `SQLite FTS5` · `FFmpeg` · `AI Agents & MCP`
-
----
-
-<sub>Always excited to connect with ambitious builders, founders, and teams working on developer tools, AI platforms, or high-craft products (Remote · Global / EU).</sub>
+<sub>Remote · Global / EU — always happy to talk shop with builders, founders, and high-craft engineering teams.</sub>
