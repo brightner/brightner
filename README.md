@@ -1,44 +1,48 @@
 ### Hi, I'm Brightner Ferreira
 
-**Founder, Design Engineer & Product Frontend** focused on developer tools, design systems, and AI-native media/engineering platforms.
+**Builder, Systems Thinker & AI-Native Product Engineer.**
 
-I care deeply about the details users feel every day — keyboard navigation, focus states, IME and Unicode edge cases, accessible controls, chart readability, and deterministic high-performance interfaces.
+I don't stay inside one box — I obsess over turning messy, slow workflows into fast, sharp products. I love jumping from low-level rendering engines and multi-agent orchestration pipelines straight to pixel-level UI craft, keyboard shortcuts, and developer experience.
+
+If something feels sluggish, clunky, or broken, I pull it apart and ship a better version.
 
 ---
 
-#### Selected Work
+#### What I'm Building
 
 ##### **Cutbeacon** · *Founder · Private Production Platform*
-An agent-native video studio and deterministic rendering platform built from the ground up — *"specify the style, ship the finished film."*
+An agent-native video studio and deterministic rendering engine built from scratch — *"describe the style, ship the finished film."*
 
-- **Custom Deterministic Render Engine** — Headless Chromium/WebGL + hardware-accelerated HEVC/FFmpeg pipeline engineered for frame-accurate motion design and high-throughput rendering, matching and outperforming reference HTML-to-video workflows.
-- **10-Stage Resilient Production DAG** — Checkpointable orchestration (`script → factual check → scene plan → FTS5 media retrieval → assembly → QA gates → GPU render → delivery`) with SQLite FTS5 indexing across thousands of clips and scenes.
-- **Studio Cockpit & Analytics UI** — Dark-mode product interface built with Next.js, TypeScript, Tailwind CSS, and `shadcn/ui` featuring outlier research, live pipeline telemetry, and automated YouTube performance analytics.
+- **Custom Deterministic Render Engine** — Headless Chromium/WebGL + hardware-accelerated HEVC/FFmpeg pipeline built for frame-accurate motion design and high-throughput rendering, rivaling and beating reference HTML-to-video workflows.
+- **Multi-Agent 10-Stage Production DAG** — Checkpointable orchestration (`script → factual check → scene plan → FTS5 media retrieval → assembly → QA gates → GPU render → delivery`) powered by SQLite FTS5 indexing across thousands of clips and scenes.
+- **Studio Cockpit & Analytics** — Real-time Next.js + TypeScript + `shadcn/ui` workspace combining outlier intelligence, pipeline telemetry, and automated YouTube performance analytics.
+- **AI-First Engineering** — Daily heavy user and orchestrator of autonomous coding agents, custom MCP tools, and headless verification loops to ship at startup speed without cutting engineering rigor.
 
 ---
 
-#### Active Open-Source Contributions
+#### Open-Source Contributions
 
-| Project | Focus | Contributions |
+I contribute surgical, test-backed fixes to tools I genuinely admire — focused on real user friction, edge cases, interaction craft, and accessibility:
+
+| Project | Focus Areas | Live PRs |
 | :--- | :--- | :--- |
-| **[supabase/supabase](https://github.com/supabase/supabase)** | Studio UI, data formatting, charts, mobile navigation, keyboard & a11y | [View PRs →](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner) |
-| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | Web UI, data tables, trace inspection, prompt workflows, IME & a11y | [View PRs →](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner) |
+| **[supabase/supabase](https://github.com/supabase/supabase)** | Studio UX, query/chart precision, JSON & SQL workflows, mobile & keyboard navigation | [View PRs →](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner) |
+| **[langfuse/langfuse](https://github.com/langfuse/langfuse)** | Web UI, data tables, trace & prompt ergonomics, IME/keyboard handling, accessibility | [View PRs →](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner) |
 
 ---
 
-#### Engineering Craft
+#### How I Think & Build
 
-- **Interaction Craft** — Predictable focus management, keyboard-first workflows, pointer/touch resilience, and zero-jank UI transitions.
-- **Accessibility by Default** — Semantic controls, clear screen-reader labels, proper hit targets, and zero nested interactive traps.
-- **Precision in Data UI** — Clean number/time/chart formatting, boundary-safe rounding, and layout stability across desktop and mobile viewports.
-- **AI & Media Systems** — End-to-end automation pipelines combining TypeScript, Next.js, Python, SQLite FTS5, Playwright, and FFmpeg.
+- **End-to-End Ownership** — Comfortable moving from architecture, Python/Node tooling, and performance profiling to design systems and interaction polish.
+- **Speed With Proof** — Ship fast, keep diffs tight, write regression tests that fail first, and verify in real headless browsers.
+- **Relentless Curiosity** — Always experimenting with AI agents, creative pipelines, browser automation, and developer tools to unlock unfair leverage.
 
 ---
 
 #### Core Stack
 
-`TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Radix UI` · `shadcn/ui` · `Vitest` · `Playwright` · `Python` · `SQLite FTS5` · `FFmpeg`
+`TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Radix UI` · `shadcn/ui` · `Node.js` · `Python` · `Playwright` · `Vitest` · `SQLite FTS5` · `FFmpeg` · `AI Agents & MCP`
 
 ---
 
-<sub>Open to Design Engineer & Product Frontend roles (Remote · Global / EU) and technical founder collaborations.</sub>
+<sub>Always excited to connect with ambitious builders, founders, and teams working on developer tools, AI platforms, or high-craft products (Remote · Global / EU).</sub>
