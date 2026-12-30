@@ -1,0 +1,37 @@
+name: Grow the profile bonsai
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  grow:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: egorthinks/git-bonsai@4cbf7b58f7c5d8216d316325f41e4e1b2997aa53 # v1.1.0
+        with:
+          user: brightner
+          new-year: 'off'
+          commit: 'false'
+
+      - name: Publish only the two animations
+        run: |
+          git add -- output/bonsai.gif output/bonsai-growth.gif
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh the bonsai" -- output/bonsai.gif output/bonsai-growth.gif
+          git push origin HEAD:refs/heads/main
