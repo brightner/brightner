@@ -1,18 +1,23 @@
 # Brightner
 
-I’m a founder and product engineer in Brazil. I build tools for video production.
+Founder & product engineer from Brazil. Building software that turns ideas into finished films—and sharpening the open-source tools I build on every day.
 
-## Work
+---
 
-I’m building **Cutbeacon**, an automated video studio. Its render engine uses Chromium, WebGL and FFmpeg.
+### Now
 
-In [Supabase Studio](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner), I work on chart labels and search filters.
+**Cutbeacon** — An agent-native video studio and deterministic rendering engine. Give it a story and a visual language; it handles scripting, scene direction, motion design, and frame-accurate mastering end to end—turning hours of timeline work into a reproducible pipeline built on Chromium, WebGL, Python, and FFmpeg.
 
-In [Langfuse](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner), I fix keyboard shortcuts and text input in forms and dashboards.
+### Open Source
 
-<sub>TypeScript · React · Node.js · Python · SQLite · Playwright</sub>
+Most software breaks in the last 5%—the edge cases, keyboard flows, state bugs, and subtle UX rough edges that slow teams down every day. I spend part of every week contributing focused, test-backed fixes upstream to developer tools I admire and rely on:
 
-## Recent Pull Requests
+- **[Supabase](https://github.com/supabase/supabase/pulls?q=is%3Apr+author%3Abrightner)** — Product & UX reliability across Supabase Studio's dashboard, SQL workflows, and data tooling.
+- **[Langfuse](https://github.com/langfuse/langfuse/pulls?q=is%3Apr+author%3Abrightner)** — Interaction craft, observability ergonomics, and interface polish across the open-source LLM engineering platform.
+
+<sub>TypeScript · React · Next.js · Node.js · Python · SQLite · Playwright · WebGL · FFmpeg</sub>
+
+### Recent Pull Requests
 
 <!-- LIVE_PRS:START -->
 - Langfuse · [Reset the selected suggestion between comment mentions (#23122)](https://github.com/langfuse/langfuse/pull/23122)
