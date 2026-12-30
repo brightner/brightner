@@ -20,3 +20,14 @@ I care deeply about the details users feel every day — keyboard navigation, fo
 - **Interaction Craft** — Predictable focus management, keyboard-first workflows, pointer/touch resilience, and zero-jank UI transitions.
 - **Accessibility by Default** — Semantic controls, clear screen-reader labels, proper hit targets, and zero nested interactive traps.
 - **Precision in Data UI** — Clean number/time/chart formatting, boundary-safe rounding, and layout stability across desktop and mobile viewports.
+- **AI & Developer Tooling** — Building end-to-end creative and engineering automation systems with TypeScript, Next.js, and Python.
+
+---
+
+#### Core Stack
+
+`TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Radix UI` · `shadcn/ui` · `Vitest` · `Playwright` · `Node.js` · `Python`
+
+---
+
+<sub>Open to Design Engineer & Product Frontend roles (Remote · Global / EU).</sub>
